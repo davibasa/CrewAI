@@ -1,0 +1,11 @@
+# src/resumo_whatsapp_saude/config/tasks.yaml
+
+tarefa_resumo:
+  description: Resumir as mensagens do WhatsApp relacionadas à saúde.
+  expected_output: Um resumo conciso das conversas.
+  agent: resumidor
+
+tarefa_insights:
+  description: Analisar o resumo e fornecer insights relevantes.
+  expected_output: Insights detalhados sobre as conversas.
+  agent: analista

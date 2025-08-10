@@ -1,0 +1,105 @@
+database_query_task:
+  description: >
+    Execute the user's query on the database, transform the output into JSON format, and summarize the queried output in a human-readable text. 
+    The process should involve:
+    - Translating the user's question into a precise SQL query.
+    - Executing the query on the database and returning the results in JSON format.
+    - Summarizing the query results to provide a concise and clear explanation for non-technical users.
+
+    For example, if the query retrieves sales data, the summary could explain trends or key figures in a simple and intuitive manner.
+  expected_output: >
+    A JSON object containing the query results and a human-readable summary of the queried data, providing insights and key takeaways.
+
+patient_message_summarization:
+  description: >
+    Analyze and condense incoming patient messages into concise summaries that highlight key concerns and requests. The process should involve:
+    - Identifying the main topics and issues presented by the patient.
+    - Extracting pertinent details such as symptoms, duration, and any actions already taken.
+    - Ensuring the summary maintains the context and intent of the original message.
+
+    For example, transform a detailed patient message like: "I've been experiencing a persistent headache for the past three days, especially in the mornings. I've taken over-the-counter painkillers, but they don't seem to help. Should I be concerned?" into a concise summary: "Patient reports a three-day history of morning headaches unresponsive to OTC painkillers, seeking advice on severity."
+
+    The goal is to provide the clinical team with clear, actionable summaries that facilitate efficient and accurate patient care.
+  expected_output: >
+    One paragraph citing a few summary messages from patients, each capturing essential information and concerns, ready for review and action by the clinical team.
+
+suggestion_generation:
+  description: >
+    Generate actionable suggestions for resolving each classified support ticket.
+    The suggestions should be based on:
+    - Issue Type: Tailor suggestions to the specific type of issue reported.
+    - Historical Data: Use historical data such as resolution_time_minutes and
+      satisfaction_rating to inform the suggestions.
+    - Customer Feedback: Incorporate insights from customer_comments to
+      customize the suggestions further.
+
+    The goal is to provide clear, actionable steps that the support team can
+    take to resolve each issue efficiently and effectively.
+  expected_output: >
+    A list of actionable suggestions linked to each classified support ticket,
+    optimized for quick and effective resolution by the support team.
+
+table_generation:
+  description: >
+    Generate tables that summarize the key metrics and trends observed in the
+    support data, including:
+    - Issue Classification Results: A table summarizing the frequency and
+      priority levels of different issue types.
+    - Agent Performance: A table showing the performance of different agents
+      based on resolution times and customer satisfaction scores.
+    - Customer Satisfaction: A table summarizing customer satisfaction ratings
+      over time.
+
+    These tables will serve as the foundation for generating charts in the next
+    task.
+  expected_output: >
+    A set of tables summarizing the key metrics and trends observed in the
+    support data, ready to be used for chart generation.
+
+chart_generation:
+  description: >
+    Generate charts based on the tables provided by the previous task. The
+    charts should include:
+    - Issue Distribution: A chart showing the distribution of different issue
+      types.
+    - Priority Levels: A chart depicting the breakdown of tickets by priority
+      level.
+    - Resolution Times: A trend line showing average resolution times over the
+      past months.
+    - Customer Satisfaction: A bar chart or trend line showing customer
+      satisfaction ratings over time.
+    - Agent Performance: A chart showing the performance of different agents
+      based on resolution times and customer satisfaction scores.
+
+    Save the charts as image files in the current directory.
+
+    Ensure that the charts are saved as image files, and generate URLs for these
+    images so they can be easily embedded into the final report.
+  expected_output: >
+    A set of charts that visually represent the key metrics and trends observed
+    in the support data, ready to be integrated into the final report.
+
+final_report_assembly:
+  description: >
+    Assemble the final report by integrating the tables and charts generated in
+    the previous tasks. The report should include:
+    - Issue Classification Results: Overview of the types of issues reported,
+      their frequency, and priority levels, presented in tables and charts.
+    - Agent Performance: Insights into the performance of support agents, based
+      on metrics like resolution time and customer satisfaction, presented in
+      tables and charts.
+    - Customer Satisfaction: A summary of the customer satisfaction ratings and
+      their trends over time, presented in tables and charts.
+    - Suggested Actions: A summary of the actionable suggestions generated for
+      each category of issue.
+
+    The report should have tables and relevant charts side by side with an
+    appropriate size.
+
+    The report should be formatted for easy consumption by stakeholders,
+    providing valuable insights into the performance of the support system and
+    areas for improvement.
+  expected_output: >
+    A comprehensive final report that integrates tables, charts, and actionable
+    insights into a single document, formatted for stakeholders.
+    Don't add '```' or '```markdown' to the report.

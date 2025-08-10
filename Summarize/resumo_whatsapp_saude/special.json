@@ -1,0 +1,25 @@
+[ 
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Olá, gostaria de agendar uma avaliação.\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Odontológica\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Essa semana eu não consigo\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Teria segunda ?\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Só consigo as 10hs\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Pode\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Perfeito\" }"
+},
+{ 
+"message":"{ \"type\": \"human\", \"message\": \"Me manda a localização\" }"
+}]

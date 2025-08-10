@@ -1,0 +1,361 @@
+[ 
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Olá, tudo bem?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Olá! Estou bem, obrigado. Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Eu gostaria de marcar uma consulta, vocês têm horários disponíveis na próxima semana?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Claro! Temos horários disponíveis pela manhã e à tarde de segunda a sexta. Você tem alguma preferência de dia e horário?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Pode ser na segunda-feira, pela manhã.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Perfeito! Na segunda-feira temos horários às 9h, 10h e 11h. Qual seria melhor para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"O horário das 9h está ótimo. Qual é o valor da consulta inicial?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"O valor da consulta inicial é de R$ 250,00. A consulta inclui a avaliação completa e, se necessário, um plano de tratamento.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Entendi. E vocês aceitam algum convênio?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, trabalhamos com alguns convênios, como Bradesco Saúde, Amil e SulAmérica. Você possui algum desses convênios?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Tenho o SulAmérica, ele cobre a consulta inicial?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, com o SulAmérica, a consulta inicial está totalmente coberta. Apenas é necessário apresentar a carteirinha no dia da consulta.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Perfeito! Pode agendar para segunda-feira às 9h então.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Consulta marcada para segunda-feira às 9h. Preciso de mais alguma informação ou está tudo certo por enquanto?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Está tudo certo. Obrigado pela ajuda!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Ficamos à disposição para qualquer outra dúvida. Até a consulta!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Até lá!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, bom dia!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Bom dia! Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou com uma dor no dente e queria saber se vocês têm algum horário disponível para hoje.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sinto muito pela dor! Temos sim horários disponíveis. Você prefere vir pela manhã ou à tarde?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"De tarde seria melhor. Vocês têm algo por volta das 15h?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, temos um horário disponível às 15h15. Esse horário funciona para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Funciona sim. Quanto custa uma consulta de emergência?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"A consulta de emergência custa R$ 300,00, e inclui uma avaliação para identificar o problema e, se necessário, iniciar o tratamento na mesma visita.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Certo. E vocês realizam tratamentos no mesmo dia se for necessário?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, se o tratamento for simples, como uma restauração, podemos resolver no mesmo dia. Para casos mais complexos, podemos agendar um retorno.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Perfeito. Eu vou precisar de um retorno ao trabalho, vocês emitem atestado?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, emitimos atestado médico odontológico no final da consulta, caso necessário.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Ótimo. Então, por favor, marque para hoje às 15h15.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Consulta agendada para hoje às 15h15. Caso precise de mais alguma coisa, estamos à disposição.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Muito obrigado pela atenção!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Estamos aqui para ajudar. Até mais!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Até logo!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Olá, tudo bem?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Olá! Estou bem, obrigado. Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Eu gostaria de marcar uma consulta, vocês têm horários disponíveis na próxima semana?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Claro! Temos horários disponíveis pela manhã e à tarde de segunda a sexta. Você tem alguma preferência de dia e horário?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Pode ser na segunda-feira, pela manhã.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Perfeito! Na segunda-feira temos horários às 9h, 10h e 11h. Qual seria melhor para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"O horário das 9h está ótimo. Qual é o valor da consulta inicial?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"O valor da consulta inicial é de R$ 250,00. A consulta inclui a avaliação completa e, se necessário, um plano de tratamento.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Entendi. E vocês aceitam algum convênio?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, trabalhamos com alguns convênios, como Bradesco Saúde, Amil e SulAmérica. Você possui algum desses convênios?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Tenho o SulAmérica, ele cobre a consulta inicial?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, com o SulAmérica, a consulta inicial está totalmente coberta. Apenas é necessário apresentar a carteirinha no dia da consulta.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Perfeito! Pode agendar para segunda-feira às 9h então.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Consulta marcada para segunda-feira às 9h. Preciso de mais alguma informação ou está tudo certo por enquanto?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Está tudo certo. Obrigado pela ajuda!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Ficamos à disposição para qualquer outra dúvida. Até a consulta!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Até lá!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, bom dia!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Bom dia! Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou com uma dor no dente e queria saber se vocês têm algum horário disponível para hoje.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sinto muito pela dor! Temos sim horários disponíveis. Você prefere vir pela manhã ou à tarde?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"De tarde seria melhor. Vocês têm algo por volta das 15h?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, temos um horário disponível às 15h15. Esse horário funciona para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Funciona sim. Quanto custa uma consulta de emergência?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"A consulta de emergência custa R$ 300,00, e inclui uma avaliação para identificar o problema e, se necessário, iniciar o tratamento na mesma visita.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Certo. E vocês realizam tratamentos no mesmo dia se for necessário?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, se o tratamento for simples, como uma restauração, podemos resolver no mesmo dia. Para casos mais complexos, podemos agendar um retorno.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Perfeito. Eu vou precisar de um retorno ao trabalho, vocês emitem atestado?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, emitimos atestado médico odontológico no final da consulta, caso necessário.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Ótimo. Então, por favor, marque para hoje às 15h15.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Consulta agendada para hoje às 15h15. Caso precise de mais alguma coisa, estamos à disposição.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Muito obrigado pela atenção!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Estamos aqui para ajudar. Até mais!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Até logo!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, bom dia.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Bom dia! Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Só estava navegando no site de vocês, obrigado.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Certo, estamos à disposição se precisar de mais informações!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Ok, obrigado.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, tudo bem?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Oi, tudo ótimo! Como posso ajudar?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou pensando em fazer um check-up, mas ainda não decidi.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Entendo. Se precisar, temos horários disponíveis. Posso agendar algo para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Vou pensar um pouco mais. Obrigado pela atenção.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Estaremos aqui se precisar.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, boa tarde.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Boa tarde! Como posso ajudar?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou precisando de uma limpeza dentária, vocês têm horários para amanhã?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, temos horários disponíveis. Você prefere de manhã ou à tarde?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"De manhã seria bom. Quanto custa a limpeza?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"O valor da limpeza é R$ 150,00. Podemos agendar para 9h?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Ok, vou ver se consigo me organizar e confirmo mais tarde.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Perfeito, estaremos aqui à disposição!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Olá, tenho uma emergência. Meu dente quebrou, vocês têm horário ainda hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sinto muito por isso! Temos sim, posso agendar para as 17h. Funciona para você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Funciona sim. E quanto custa para consertar?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Depende do procedimento, mas uma avaliação inicial custa R$ 250,00.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Tudo bem, pode marcar pra mim, por favor.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Consulta agendada para as 17h. Estamos à disposição para qualquer dúvida.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Muito obrigado, até mais tarde!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"De nada! Até mais!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, boa tarde.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Boa tarde! Como posso ajudar?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Só estava olhando. Obrigado.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Certo, estamos à disposição para qualquer dúvida!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Olá, tudo bem?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Oi! Tudo bem, e com você?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou pesquisando preços para uma limpeza de dente, mas não tenho certeza se vou fazer ainda.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Entendo, a limpeza custa R$ 150,00. Se decidir fazer, podemos agendar um horário.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Ok, obrigado, vou pensar.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, bom dia!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Bom dia! Como posso ajudá-lo hoje?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Estou pensando em marcar uma consulta para ver como estão meus dentes.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Ótimo! Temos horários disponíveis, você gostaria de marcar?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Talvez na semana que vem. Preciso ver como será minha agenda.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Tudo bem! Estamos à disposição para quando você quiser marcar.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, vocês fazem clareamento dentário?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Sim, fazemos! Gostaria de saber mais sobre o procedimento?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Sim, mas estou apenas pesquisando por enquanto.\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Entendo, o clareamento custa R$ 500,00 e leva cerca de 1 hora. Se você tiver interesse, podemos marcar.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Obrigado pelas informações. Vou ver se faço.\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Oi, preciso fazer uma avaliação ortodôntica. Vocês têm horários para a próxima semana?\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Temos sim! Posso agendar para terça-feira às 14h?\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"14h está ótimo, pode marcar!\"}"
+},
+{ 
+"message":"{\"type\": \"bot\", \"message\": \"Pronto, consulta agendada para terça-feira às 14h. Até lá!\"}"
+},
+{ 
+"message":"{\"type\": \"human\", \"message\": \"Obrigado!\"}"
+}]
